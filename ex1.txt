@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+void main() {
+    int ano_nascimento = 2001;
+    printf("Nome: Anthony\n ano de nascimento: %d", ano_nascimento);
+    
+    
+}

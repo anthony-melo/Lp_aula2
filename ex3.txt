@@ -1,0 +1,13 @@
+#include <stdio.h>
+void main () {
+    
+    int quantidade_mouse = 5;
+    float preço_unitario = 320.48;
+    float total = quantidade_mouse * preço_unitario;
+    
+    printf("produto: mouse\n");
+    printf("quantidade: %d\n", quantidade_mouse);
+    printf("preço por unidade: R$ %2.f\n", preço_unitario);
+    printf("o valor total é de: R$ %2.f", total);
+    
+}

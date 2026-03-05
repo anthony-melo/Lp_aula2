@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+void main() {
+    float meu_dinheiro = 50.00;
+    float cotação_dolar = 5.22;
+    float conversão;
+    conversão = meu_dinheiro/cotação_dolar;
+    printf("você consegue comprar ""%f", conversão);
